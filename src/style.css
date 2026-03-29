@@ -1,0 +1,135 @@
+.textCut{
+  text-decoration: line-through;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Container */
+.container {
+  background: #fff;
+  padding: 25px;
+  width: 350px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Input */
+form input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+form input:focus {
+  border-color: #667eea;
+}
+
+/* Button */
+form button {
+  padding: 10px 15px;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #5a67d8;
+}
+
+/* Todo List Container */
+.todoContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Each Todo */
+.todo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f5f6fa;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.todo:hover {
+  background: #e2e8f0;
+}
+
+/* Checkbox */
+.todo input[type="checkbox"] {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/* Text */
+.todo p {
+  flex: 1;
+  margin-left: 10px;
+}
+
+/* Delete Button */
+.deleteBtn {
+  background: crimson;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.deleteBtn:hover {
+  background: darkred;
+}
+
+/* Completed Text */
+.textCut {
+  text-decoration: line-through;
+  color: gray;
+  opacity: 0.7;
+}
+
+/* Empty State */
+.todoContainer:empty::before {
+  content: "No Todos Yet 😴";
+  text-align: center;
+  color: gray;
+}
